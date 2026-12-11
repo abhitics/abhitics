@@ -83,7 +83,7 @@
   <img src="https://img.shields.io/badge/Transformers-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  
+  <img src="https://img.shields.io/badge/LangSmith-537FC4?style=for-the-badge&logo=langchain&logoColor=white" />
 
 
 ### 💾 Version Control
