@@ -21,7 +21,9 @@
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
 <div align="center">
-
+<br/>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=abhitics" alt="GitHub Streak" /></a>
+  
 ### 💻 Programming Languages
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
